@@ -1,0 +1,66 @@
+body {
+font-family: 'Poppins', sans-serif;
+margin: 0;
+padding: 0;
+background-color: #f5f5f5;
+color: #333;
+}
+
+header {
+background-color: #8B0000;
+color: white;
+padding: 15px 0;
+text-align: center;
+}
+
+nav {
+text-align: center;
+margin-top: 10px;
+}
+
+nav a {
+text-decoration: none;
+color: white;
+background-color: #8B0000;
+padding: 8px 15px;
+border-radius: 20px;
+margin: 0 5px;
+}
+
+nav a:hover {
+background-color: #ddd;
+}
+
+.about-section {
+max-width: 900px;
+margin: 50px auto;
+background-color: white;
+padding: 40px;
+border-radius: 15px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about-section h2 {
+color: #8B0000;
+text-align: center;
+}
+
+.about-section p {
+line-height: 1.8;
+text-align: justify;
+}
+
+.mission {
+margin-top: 30px;
+padding: 20px;
+background-color: #e8f5e9;
+border-radius: 10px;
+}
+
+footer {
+text-align: center;
+padding: 15px;
+background-color: #8B0000;
+color: white;
+margin-top: 50px;
+}

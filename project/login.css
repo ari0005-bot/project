@@ -1,0 +1,117 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+.login {
+  background-color: #fff5f5; 
+  color: #8B0000;
+  display: block;
+  padding: 80px;
+  margin: 100px auto;
+  border-radius: 10px;
+  width: 40%;
+  box-shadow: 0 0 15px rgba(139, 0, 0, 0.4);
+}
+
+h2 {
+  background-color: #8B0000;
+  color: white;
+  padding: 12px;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+input {
+  height: 35px;
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #8B0000;
+  padding: 5px 10px;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+input:focus {
+  border-color: #a52a2a;
+  box-shadow: 0 0 5px rgba(139, 0, 0, 0.5);
+}
+
+.log {
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  background-color: #8B0000;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.but2 {
+  background-color: #8B0000;
+  margin: 5px;
+  margin-right: 12px;
+  padding: 12px;
+}
+
+button:hover {
+  background-color: #a52a2a;
+}
+
+/* tab 768 */
+@media (max-width: 768px) {
+  .login {
+    width: 70%;
+    padding: 60px;
+    margin: 80px auto;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+/* hp 425 */
+@media (max-width: 425px) {
+  .login {
+    width: 90%;
+    padding: 30px 20px;
+    margin: 50px auto;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+    padding: 10px;
+  }
+
+  input {
+    height: 35px;
+    font-size: 0.9rem;
+  }
+
+  button {
+    width: 100%;
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+}
